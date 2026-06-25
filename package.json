@@ -1,0 +1,22 @@
+{
+  "name": "chatgptwebapi",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "server": "node api-server.js",
+    "run": "node runner.js",
+    "clear": "node -e \"require('fs').writeFileSync('./results.jsonl','',{encoding:'utf8'});console.log('results.jsonl cleared.');\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "body-parser": "^2.3.0",
+    "express": "^5.2.1",
+    "playwright": "^1.61.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}

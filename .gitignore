@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Local cache / logs / screenshots
+debug/
+*.png
+results.jsonl
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
